@@ -1,0 +1,76 @@
+.container {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+    color: #111999;
+    background-color: aliceblue;
+
+}
+
+
+#calculator {
+    width: 300px;
+    height: 400px;
+    margin: 70px auto;
+    padding: 20px;
+    border: 2px solid #e684ca;
+    border-radius: 5px;
+    background-color: rgb(241, 236, 236);
+
+}
+
+#display {
+    width: 100%;
+    height: 40px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ea8c8c;
+    border-radius: 5px;
+    background-color: #f0f0f0;  
+
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 2fr);
+    gap: 20px;
+    margin-top: 50px;
+    box-shadow: 0 4px 8px var(--buttons-shadow),0 12px 20px rgb(255, 0, 0);
+    transform: translateY(-20px);
+
+}
+
+.btn {
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid rgb(92, 118, 186);
+    border-radius: 8px;
+    background-color: #efd7d7;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: rebeccapurple;
+}
+
+#clear {
+    background-color: #f17878;
+    color: white;
+    transition: background-color 0.1s;
+}
+#clear:hover {
+    background-color: rgb(76, 153, 51);
+}
+
+#equals {
+    background-color: #74ec74;
+    color: white;
+}
+#equals:hover {
+    background-color: rgb(76, 153, 51);
+}
